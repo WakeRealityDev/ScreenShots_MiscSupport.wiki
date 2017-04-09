@@ -1,4 +1,4 @@
-The nitty-gritty with screen shots of how to get Thunderword files playable from Text Fiction for Thunderword app.
+The nitty-gritty with screen shots of how to get Thunderword files playable from Text Fiction for Thunderword app.  Note that these instructions and screens are not attempting to make this "one click simple", that will hopefully come later in the beta stages (and version 2 efforts) as we get all the kinks and bends worked out in the various building blocks.  The screens are clumsy and a bit intimidating, but we hope this is building a powerful and flexible system that outside app developers can leverage if they so choose.
 
 # Part 1 - Thunderword app
 
